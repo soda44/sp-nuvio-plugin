@@ -1,0 +1,26 @@
+{
+  "name": "South Park Official",
+  "version": "1.0.0",
+  "description": "Assista South Park diretamente do site oficial (BR).",
+  "author": "Claude",
+  "logo": "https://images.paramount.tech/uri/mgid:arc:imageassetref:shared.southpark.us.en:88778738-b9f9-42b7-8fcb-f2066aeb940f",
+  "scrapers": [
+    {
+      "id": "southpark_br",
+      "name": "South Park Studios (BR)",
+      "description": "Episódios completos dublados e legendados do site oficial brasileiro.",
+      "version": "1.0.0",
+      "filename": "providers/southpark.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "pt-BR"
+      ],
+      "formats": [
+        "hls"
+      ]
+    }
+  ]
+}
